@@ -1,0 +1,2 @@
+# gaganbastola.com.np
+domain
